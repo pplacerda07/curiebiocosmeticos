@@ -282,7 +282,7 @@
       '    <p class="paragraph p-one">' + product.category.toUpperCase() + "</p>",
       '    <h2 class="title-2 modal__title">' + product.name + "</h2>",
       '    <p class="paragraph modal__price">' + product.price + "</p>",
-      '    <p class="paragraph">' + product.detailedDescription + "</p>",
+      '    <p class="paragraph modal__desc">' + product.detailedDescription + "</p>",
       '    <div class="modal__cols row">',
       "      <div>" + lista("BENEFÍCIOS", product.benefits, "ul") + "</div>",
       "      <div>" + lista("ATIVOS", product.ingredients, "ul") + "</div>",

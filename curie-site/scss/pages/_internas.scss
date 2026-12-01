@@ -575,9 +575,12 @@
 .timeline__item p,
 .line-card p,
 .benefits ul li,
+.benefits > .container > .paragraph,
 .intro-content .paragraph,
 .left-oth .paragraph,
-.right-oth .paragraph {
+.right-oth .paragraph,
+.right-foot .paragraph,
+.modal__desc {
   text-align: justify;
   text-justify: inter-word;
   hyphens: auto;
@@ -590,9 +593,12 @@
   .timeline__item p,
   .line-card p,
   .benefits ul li,
+  .benefits > .container > .paragraph,
   .intro-content .paragraph,
   .left-oth .paragraph,
-  .right-oth .paragraph {
+  .right-oth .paragraph,
+  .right-foot .paragraph,
+  .modal__desc {
     text-align: left;
   }
 }

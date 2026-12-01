@@ -2338,9 +2338,12 @@ footer.footer .mini-container {
 .timeline__item p,
 .line-card p,
 .benefits ul li,
+.benefits > .container > .paragraph,
 .intro-content .paragraph,
 .left-oth .paragraph,
-.right-oth .paragraph {
+.right-oth .paragraph,
+.right-foot .paragraph,
+.modal__desc {
   text-align: justify;
   text-justify: inter-word;
   hyphens: auto;
@@ -2352,9 +2355,12 @@ footer.footer .mini-container {
   .timeline__item p,
   .line-card p,
   .benefits ul li,
+  .benefits > .container > .paragraph,
   .intro-content .paragraph,
   .left-oth .paragraph,
-  .right-oth .paragraph {
+  .right-oth .paragraph,
+  .right-foot .paragraph,
+  .modal__desc {
     text-align: left;
   }
 }
