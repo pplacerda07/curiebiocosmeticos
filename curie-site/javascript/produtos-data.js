@@ -214,12 +214,38 @@ window.CURIE_PRODUCTS = [
     ],
   },
   {
+    // Produto novo. Foto, texto de venda, ativos e modo de uso ainda vem
+    // com a Dany: nada aqui e inventado, por isso as listas estao vazias.
+    name: "Sérum Nia-Pure",
+    description: "Sérum de niacinamida",
+    detailedDescription: "Sérum de niacinamida. Descrição completa em breve.",
+    image: "",
+    price: "R$ 97,00",
+    category: "Séruns",
+    benefits: [],
+    ingredients: [],
+    howToUse: [],
+  },
+  {
+    // Produto novo. Foto, texto de venda, ativos e modo de uso ainda vem
+    // com a Dany: nada aqui e inventado, por isso as listas estao vazias.
+    name: "Sérum C-Lumina",
+    description: "Sérum de vitamina C",
+    detailedDescription: "Sérum de vitamina C. Descrição completa em breve.",
+    image: "",
+    price: "R$ 98,00",
+    category: "Séruns",
+    benefits: [],
+    ingredients: [],
+    howToUse: [],
+  },
+  {
     name: "Hidratante Facial",
     description: "Hidratação balanceada com extratos botânicos e vitaminas para pele saudável e luminosa",
     detailedDescription:
       "Um hidratante facial desenvolvido para proporcionar hidratação equilibrada e conforto imediato à pele. Sua fórmula reúne extrato de aveia para suavizar e acalmar, D-Pantenol para reparação, vitamina E como poderoso antioxidante, extrato de aloe vera para hidratação profunda e vitamina A para renovação celular. Esta combinação de ativos botânicos e vitaminas essenciais promove uma pele mais saudável, macia, protegida e com luminosidade natural. Textura leve e não oleosa, ideal para uso diário.",
     image: "./images/hidratante-facial.png",
-    price: "R$ 67,00",
+    price: "R$ 64,00",
     category: "Outros",
     benefits: [
       "Hidratação equilibrada e duradoura",
@@ -240,7 +266,7 @@ window.CURIE_PRODUCTS = [
     detailedDescription:
       "Um hidratante corporal desenvolvido para proporcionar nutrição profunda e hidratação intensa para todo o corpo. Sua fórmula exclusiva combina manteiga de karité para nutrição, óleos vegetais de acuri e bocaiúva do Cerrado brasileiro, vitamina E antioxidante, manteiga de aloe vera hidratante, pantenol reparador e um blend harmonioso de óleos essenciais que perfumam delicadamente a pele. Esta composição rica em ativos naturais deixa a pele extremamente macia, nutrida, protegida e com fragrância envolvente. Textura cremosa de fácil espalhabilidade e absorção.",
     image: "./images/hidratante-corporal.png",
-    price: "R$ 78,00",
+    price: "R$ 95,00",
     category: "Outros",
     benefits: [
       "Nutrição profunda e hidratação intensa",
@@ -262,6 +288,19 @@ window.CURIE_PRODUCTS = [
       "Massageie suavemente até completa absorção.",
       "Use diariamente para manter a pele nutrida e protegida.",
     ],
+  },
+  {
+    // Produto novo. Foto, texto de venda, ativos e modo de uso ainda vem
+    // com a Dany: nada aqui e inventado, por isso as listas estao vazias.
+    name: "Água Micelar Bifásica",
+    description: "Limpeza e remoção de maquiagem em duas fases",
+    detailedDescription: "Limpeza e remoção de maquiagem em duas fases. Descrição completa em breve.",
+    image: "",
+    price: "R$ 55,00",
+    category: "Outros",
+    benefits: [],
+    ingredients: [],
+    howToUse: [],
   },
   {
     name: "Sabonete Facial em Pó",
@@ -304,6 +343,19 @@ window.CURIE_PRODUCTS = [
       "Massageie suavemente até formar espuma.",
       "Enxágue abundantemente com água.",
     ],
+  },
+  {
+    // Produto novo. Foto, texto de venda, ativos e modo de uso ainda vem
+    // com a Dany: nada aqui e inventado, por isso as listas estao vazias.
+    name: "Leave-in",
+    description: "Finalizador sem enxágue para o dia a dia",
+    detailedDescription: "Finalizador sem enxágue para o dia a dia. Descrição completa em breve.",
+    image: "",
+    price: "R$ 64,00",
+    category: "Condicionador",
+    benefits: [],
+    ingredients: [],
+    howToUse: [],
   },
   {
     // Produto novo. Foto, texto de venda, ativos e modo de uso ainda vem
