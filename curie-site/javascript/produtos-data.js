@@ -306,6 +306,20 @@ window.CURIE_PRODUCTS = [
     ],
   },
   {
+    // Produto novo. Foto, texto de venda, ativos e modo de uso ainda vem
+    // com a Dany: nada aqui e inventado, por isso as listas estao vazias.
+    name: "Máscara Capilar",
+    description: "Tratamento intensivo para os fios",
+    detailedDescription:
+      "Máscara capilar de tratamento intensivo. Descrição completa em breve.",
+    image: "",
+    price: "R$ 64,00",
+    category: "Condicionador",
+    benefits: [],
+    ingredients: [],
+    howToUse: [],
+  },
+  {
     name: "Condicionador Sólido Cabelo Oleoso",
     description: "Fórmula leve e equilibrada com jaborandi para cabelos oleosos, promovendo leveza e brilho natural",
     detailedDescription:

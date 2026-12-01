@@ -183,7 +183,7 @@
       .map(function (item) {
         return [
           '<div class="drawer__item row" data-id="' + item.id + '">',
-          '  <div class="img-box"><img src="' + item.image + '" alt="' + item.name + '" /></div>',
+          '  <div class="img-box">' + fotoMarkup(item, { compacta: true }) + "</div>",
           '  <div class="drawer__info">',
           '    <h4 class="paragraph">' + item.name + "</h4>",
           '    <p class="paragraph price">' + item.price + "</p>",
@@ -227,6 +227,46 @@
     pauseScroll(false);
   }
 
+  /* ---------- foto do produto ---------- */
+  // Produto novo entra no catalogo antes da foto ficar pronta. Em vez de
+  // deixar a imagem quebrada, o lugar da foto mostra o simbolo da marca.
+
+  function temFoto(product) {
+    return !!(product && product.image && String(product.image).trim());
+  }
+
+  function fotoMarkup(product, opcoes) {
+    opcoes = opcoes || {};
+    if (temFoto(product)) {
+      return (
+        '<img src="' + product.image + '" alt="' + product.name + '"' +
+        (opcoes.lazy ? ' loading="lazy" decoding="async"' : "") +
+        " />"
+      );
+    }
+    return [
+      '<div class="sem-foto' + (opcoes.compacta ? " sem-foto--compacta" : "") + '">',
+      '  <img class="sem-foto__marca" src="./icons/simbolo.svg" alt="" aria-hidden="true" />',
+      opcoes.compacta ? "" : '  <span>FOTO EM BREVE</span>',
+      "</div>",
+    ].join("");
+  }
+
+  // so desenha a secao se houver o que mostrar
+  function lista(titulo, itens, tag) {
+    if (!itens || !itens.length) return "";
+    return (
+      '<p class="paragraph p-one">' + titulo + "</p>" +
+      "<" + tag + ">" +
+      itens
+        .map(function (b) {
+          return '<li class="paragraph">' + b + "</li>";
+        })
+        .join("") +
+      "</" + tag + ">"
+    );
+  }
+
   /* ---------- modal de produto ---------- */
 
   function openModal(product) {
@@ -237,42 +277,17 @@
     box.innerHTML = [
       '<a class="btn hover-btn modal__close" id="modal__close">FECHAR</a>',
       '<div class="modal__grid flex">',
-      '  <div class="modal__pic"><img src="' + product.image + '" alt="' + product.name + '" /></div>',
+      '  <div class="modal__pic">' + fotoMarkup(product) + "</div>",
       '  <div class="modal__content">',
       '    <p class="paragraph p-one">' + product.category.toUpperCase() + "</p>",
       '    <h2 class="title-2 modal__title">' + product.name + "</h2>",
       '    <p class="paragraph modal__price">' + product.price + "</p>",
       '    <p class="paragraph">' + product.detailedDescription + "</p>",
       '    <div class="modal__cols row">',
-      "      <div>",
-      '        <p class="paragraph p-one">BENEFÍCIOS</p>',
-      "        <ul>" +
-        product.benefits
-          .map(function (b) {
-            return '<li class="paragraph">' + b + "</li>";
-          })
-          .join("") +
-        "</ul>",
-      "      </div>",
-      "      <div>",
-      '        <p class="paragraph p-one">ATIVOS</p>',
-      "        <ul>" +
-        product.ingredients
-          .map(function (b) {
-            return '<li class="paragraph">' + b + "</li>";
-          })
-          .join("") +
-        "</ul>",
-      "      </div>",
+      "      <div>" + lista("BENEFÍCIOS", product.benefits, "ul") + "</div>",
+      "      <div>" + lista("ATIVOS", product.ingredients, "ul") + "</div>",
       "    </div>",
-      '    <p class="paragraph p-one">MODO DE USO</p>',
-      "    <ol>" +
-        product.howToUse
-          .map(function (b) {
-            return '<li class="paragraph">' + b + "</li>";
-          })
-          .join("") +
-        "</ol>",
+      lista("MODO DE USO", product.howToUse, "ol"),
       '    <a class="btn center-item modal__add" data-name="ADICIONAR" data-product="' +
         product.name +
         '"><span>ADICIONAR AO CARRINHO</span></a>',
@@ -297,11 +312,7 @@
     return [
       '<article class="product-card" data-product="' + product.name + '">',
       '  <div class="img-box">',
-      '    <img src="' +
-        product.image +
-        '" alt="' +
-        product.name +
-        '" loading="lazy" decoding="async" />',
+      "    " + fotoMarkup(product, { lazy: true }),
       '    <span class="product-card__tag">' + product.category + "</span>",
       "  </div>",
       '  <h3 class="product-card__name">' + product.name + "</h3>",
