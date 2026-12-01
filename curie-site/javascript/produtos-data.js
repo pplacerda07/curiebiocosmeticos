@@ -7,7 +7,7 @@ window.CURIE_PRODUCTS = [
     detailedDescription:
       "Um shampoo sólido fortalecedor desenvolvido para aumentar a resistência dos fios e estimular a vitalidade capilar. Sua fórmula reúne argila vermelha, extratos de chá verde, alecrim e aloe vera, além de óleos vegetais nutritivos como abacate, acuri, bocaiúva, macadâmia e manteiga de rosa mosqueta. Esses ativos trabalham em conjunto para promover limpeza equilibrada, reduzir quebra, melhorar a textura e favorecer o crescimento saudável. O resultado são cabelos mais fortes, densos e com aparência naturalmente revitalizada.",
     image: "./images/shampoo-vermelha.png",
-    price: "R$ 45,00",
+    price: "R$ 57,00",
     category: "Shampoo",
     benefits: [
       "Fortalece os fios",
@@ -40,7 +40,7 @@ window.CURIE_PRODUCTS = [
     detailedDescription:
       "Um shampoo sólido formulado para devolver maciez, brilho e vitalidade aos fios. A combinação de argila amarela, manteiga de manga, óleos vegetais de acuri e bocaiúva e extrato glicerinado de maracujá cria um tratamento nutritivo que fortalece a fibra capilar enquanto limpa de forma suave. Sua fragrância cítrica proporciona sensação de frescor, enquanto os ativos botânicos favorecem a hidratação profunda e a recuperação da textura natural dos cabelos.",
     image: "./images/shampoo-amarela.png",
-    price: "R$ 45,00",
+    price: "R$ 56,00",
     category: "Shampoo",
     benefits: [
       "Restaura a maciez dos fios",
@@ -73,7 +73,7 @@ window.CURIE_PRODUCTS = [
     detailedDescription:
       "Um shampoo sólido desenvolvido para proporcionar limpeza delicada e eficaz, ideal para o uso diário e para todos os tipos de cabelo. Sua fórmula combina agentes suaves de limpeza com argila branca, óleos vegetais de acuri e bocaiúva, manteiga de aloe vera e extratos botânicos que preservam a hidratação natural dos fios. O resultado é um cuidado equilibrado, que mantém o couro cabeludo saudável, reduz o ressecamento e deixa os cabelos mais leves, macios e com aspecto naturalmente renovado.",
     image: "./images/shampoo-branca.png",
-    price: "R$ 45,00",
+    price: "R$ 56,00",
     category: "Shampoo",
     benefits: [
       "Limpeza suave e equilibrada",
@@ -105,7 +105,7 @@ window.CURIE_PRODUCTS = [
     detailedDescription:
       "Um shampoo sólido purificante formulado para remover impurezas, oleosidade excessiva e acúmulos do dia a dia sem agredir os fios. A presença de argila preta, manteiga de karité e óleos vegetais da biodiversidade amazônica promove um detox profundo e restaurador. Sua composição une limpeza eficiente, hidratação equilibrada e fragrância marcante, entregando uma sensação de frescor e revitalização que deixa o cabelo mais solto, leve e com brilho natural.",
     image: "./images/shampoo-preta.png",
-    price: "R$ 45,00",
+    price: "R$ 56,00",
     category: "Shampoo",
     benefits: [
       "Detox profundo do couro cabeludo",
@@ -135,7 +135,7 @@ window.CURIE_PRODUCTS = [
     detailedDescription:
       "Um sérum facial anti-aging formulado com tecnologia de triplo ácido hialurônico que atua em diferentes camadas da pele para proporcionar hidratação profunda, preenchimento e redução de linhas de expressão. A combinação de ácido hialurônico de alto, médio e baixo peso molecular (nano) garante absorção completa e resultados visíveis. Enriquecido com D-Pantenol para reparação e hidrolato de alecrim para tonificação, este sérum promove uma pele mais firme, lisa e radiante.",
     image: "./images/serum-trihalo.png",
-    price: "R$ 89,00",
+    price: "R$ 120,00",
     category: "Séruns",
     benefits: [
       "Hidratação profunda em múltiplas camadas",
@@ -162,7 +162,7 @@ window.CURIE_PRODUCTS = [
     detailedDescription:
       "Um sérum facial oleoso desenvolvido com blend exclusivo de óleos vegetais nativos do Cerrado e nutrientes essenciais. Sua fórmula de toque seco proporciona nutrição profunda sem deixar a pele oleosa, ideal para todos os tipos de pele, inclusive as oleosas. Rico em vitamina E e óleos de bocaiúva, acuri, jojoba e semente de uva, este sérum promove luminosidade natural, proteção antioxidante e hidratação balanceada. O óleo essencial de laranja adiciona frescor e benefícios revitalizantes.",
     image: "./images/serum-blend-oil.png",
-    price: "R$ 89,00",
+    price: "R$ 94,00",
     category: "Séruns",
     benefits: [
       "Nutrição profunda com toque seco",
@@ -311,7 +311,7 @@ window.CURIE_PRODUCTS = [
     detailedDescription:
       "Um condicionador sólido especialmente desenvolvido para cabelos oleosos que necessitam de nutrição sem pesar. Sua fórmula combina manteiga de karité e manga para nutrição equilibrada, óleo essencial de jaborandi que ajuda a controlar a oleosidade, vitamina E antioxidante e óleos vegetais de acuri e bocaiúva do Cerrado. A proteína hidrolisada de arroz fortalece e dá corpo aos fios. Este condicionador proporciona desembaraço fácil, controle da oleosidade e brilho natural sem deixar os cabelos pesados.",
     image: "./images/condicionador-oleoso.jpg",
-    price: "R$ 48,00",
+    price: "R$ 57,00",
     category: "Condicionador",
     benefits: [
       "Controla a oleosidade dos fios",
@@ -340,7 +340,7 @@ window.CURIE_PRODUCTS = [
     detailedDescription:
       "Um condicionador sólido de tratamento intensivo formulado para cabelos secos, ressecados e quimicamente tratados que necessitam de reparação profunda. A combinação de manteiga de macadâmia e abacate proporciona nutrição intensa, enquanto os óleos essenciais de alecrim e laranja doce estimulam a vitalidade capilar. Enriquecido com vitamina E, óleos vegetais de acuri e bocaiúva do Cerrado e proteína hidrolisada de arroz que reconstrói a fibra capilar. Este condicionador devolve maciez, brilho e força aos fios danificados.",
     image: "./images/condicionador-secos.jpg",
-    price: "R$ 48,00",
+    price: "R$ 59,00",
     category: "Condicionador",
     benefits: [
       "Reparação profunda dos fios",
